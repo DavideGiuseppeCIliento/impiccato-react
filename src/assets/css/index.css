@@ -1,0 +1,108 @@
+.sfondo-dark {
+  background-color: #333;
+  color: white;
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr; /* titolo in alto, contenuto occupa il resto */
+  justify-items: center; /* centra orizzontalmente */
+  align-items: center; /* centra verticalmente SOLO il contenuto (riga 2) */
+}
+
+.page-title {
+  width: 100%;
+  text-align: center;
+  padding-top: 2rem; /* distanza dal bordo alto */
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input-char {
+  width: 50%;
+  background-color: #333;
+  border: 1px solid white;
+  color: #fff; /* <- testo bianco */
+  caret-color: #fff;
+}
+
+/* MODAL ====================== */
+/* Backdrop */
+.meg-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(2px);
+  z-index: 1040; /* sopra al contenuto */
+}
+
+/* Wrapper modale */
+.meg-modal {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  z-index: 1050;
+  padding: 1rem;
+}
+
+/* Contenuto */
+.meg-modal__content {
+  width: 100%;
+  max-width: 480px;
+  background: #111;
+  color: #eee;
+  border: 1px solid #fff2;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+
+/* Header */
+.meg-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #fff1;
+  background: linear-gradient(180deg, #1b1b1b, #141414);
+}
+
+.meg-modal__title {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+/* Body */
+.meg-modal__body {
+  padding: 1rem;
+  line-height: 1.5;
+}
+
+/* Footer */
+.meg-modal__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem 1rem;
+  border-top: 1px solid #fff1;
+}
+
+/* Pulsante close */
+.meg-close {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: #aaa;
+  font-size: 1.5rem;
+  line-height: 1;
+  padding: 0.25rem 0.5rem;
+  cursor: pointer;
+}
+.meg-close:hover {
+  color: #fff;
+}
